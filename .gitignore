@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Tesseract binaries (large)
+tesseract/
+
+# Audio files
+*.wav
+*.mp3
+
+# Picovoice model files
+*.ppn
+
+# Logs
+*.log
+
+# Node modules (if any)
+node_modules/
+
+# Database
+*.db
+*.sqlite3
+db.sqlite3
+
+# Byte-compiled
+*.pyc
+
+# Distribution
+*.tar.gz
+*.zip
+
+# Gemini/Agent artifacts
+.gemini/
+.agents/
+_agents/
+
+# Test artifacts
+teste_mic.wav
+
+# Misc
+-p/
